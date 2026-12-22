@@ -1,0 +1,321 @@
+/* MOSHI TECHNICAL SECONDARY SCHOOL WEBSITE
+   Beginner-friendly CSS: edit colours and spacing here. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263238;
+    line-height: 1.7;
+    background: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.site-header {
+    background: #123456;
+    color: white;
+    padding: 38px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.eyebrow,
+.section-label {
+    color: #0b8793;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.78rem;
+    font-weight: bold;
+}
+
+.site-header .eyebrow {
+    color: #9fe3e7;
+}
+
+.school-name h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin: 8px 0;
+}
+
+.tagline {
+    color: #e0edf4;
+}
+
+.header-button,
+.button {
+    display: inline-block;
+    background: #0b8793;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.header-button:hover,
+.button:hover {
+    background: #08636c;
+}
+
+.main-nav {
+    background: #0b8793;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 7px 10px;
+    border-radius: 4px;
+}
+
+.nav-links a:hover {
+    background: #08636c;
+}
+
+.hero {
+    background: linear-gradient(120deg, #e7f4f5, #f3f7fb);
+    padding: 85px 0;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h2 {
+    color: #123456;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.hero p {
+    max-width: 680px;
+    margin-bottom: 22px;
+}
+
+.section {
+    padding: 65px 0;
+}
+
+.section h2 {
+    color: #123456;
+    font-size: 2rem;
+    margin: 5px 0 18px;
+}
+
+.section p {
+    margin-bottom: 14px;
+}
+
+.section-light {
+    background: #f3f7fa;
+}
+
+.notice,
+.info-card {
+    background: white;
+    border: 1px solid #dce6ec;
+    border-left: 5px solid #0b8793;
+    border-radius: 7px;
+    padding: 22px;
+    margin-top: 24px;
+}
+
+.notice h3,
+.info-card h3 {
+    color: #123456;
+    margin-bottom: 8px;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.text-link,
+a {
+    color: #087783;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e0e8ed;
+    border-radius: 7px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(20, 50, 70, 0.06);
+}
+
+.card h3 {
+    color: #087783;
+    margin-bottom: 8px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    margin-top: 24px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    min-width: 780px;
+}
+
+th,
+td {
+    border: 1px solid #d8e2e8;
+    padding: 11px;
+    text-align: center;
+}
+
+th {
+    background: #123456;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background: #f3f7fa;
+}
+
+.small-note {
+    color: #61717b;
+    font-size: 0.88rem;
+    margin-top: 15px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.photo-placeholder {
+    min-height: 180px;
+    background: #e4edf1;
+    border: 2px dashed #91a9b5;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    color: #526873;
+    font-weight: bold;
+}
+
+.site-footer {
+    background: #123456;
+    color: white;
+    text-align: center;
+    padding: 28px 0;
+}
+
+.site-footer .small-note {
+    color: #d6e3eb;
+}
+
+.site-footer a {
+    color: #9fe3e7;
+}
+
+/* Responsive layout for phones and small screens */
+@media (max-width: 750px) {
+    .header-content {
+        display: block;
+    }
+
+    .header-button {
+        margin-top: 18px;
+    }
+
+    .school-name h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .two-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links a {
+        text-align: center;
+    }
+}
+.school-logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.school-photo {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px;
+}
